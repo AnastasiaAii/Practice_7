@@ -16,9 +16,6 @@ class User(BaseModel):
             }
         }
 
-class NewUser(User):
-    pass
-
 class UserSignIn(BaseModel):
     email: EmailStr
     password: str
@@ -30,3 +27,6 @@ class UserSignIn(BaseModel):
                 "password": "strong!!!",
             }
         }
+
+class NewUser(User):
+    pass

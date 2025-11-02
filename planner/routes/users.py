@@ -1,5 +1,5 @@
 from fastapi import APIRouter, HTTPException, status
-from models.user import User, UserSignIn, NewUser
+from models.users import User, UserSignIn, NewUser
 
 user_router = APIRouter(
     tags=["User"]

@@ -19,3 +19,4 @@ class Config:
             "location": "Google Meet"
         }
     }
+    
